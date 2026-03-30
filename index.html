@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exercício 2 - DOM</title>
+</head>
+<body>
+
+<img id="imagem" 
+src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/5b8d2b12-21e8-4931-8a6d-fb9ecdd60383/dfuexzw-3e0f5548-47c4-4f7a-8a4c-2d2e0b736606.png/v1/fit/w_828,h_1498/guardians_of_the_galaxy_vol_3_rocket_png_by_metropolis_hero1125_dfuexzw-414w-2x.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTk0NiIsInBhdGgiOiIvZi81YjhkMmIxMi0yMWU4LTQ5MzEtOGE2ZC1mYjllY2RkNjAzODMvZGZ1ZXh6dy0zZTBmNTU0OC00N2M0LTRmN2EtOGE0Yy0yZDJlMGI3MzY2MDYucG5nIiwid2lkdGgiOiI8PTEwNzYifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.HIYcY-reekRx3d89gHlzmD1zqk61rthvu0BsNoPdcMI" 
+width="200"
+onmouseover="trocarImagem()" 
+onmouseout="imagemOriginal()">
+
+<script>
+function trocarImagem() {
+    document.getElementById("imagem").src = "https://i.etsystatic.com/38852001/r/il/00001f/4390266452/il_680x540.4390266452_kzyd.jpg";
+}
+
+function imagemOriginal() {
+    document.getElementById("imagem").src = "https://www.pngfind.com/pngs/m/461-4616294_peter-quill-png-star-lord-transparent-png.png";
+}
+</script>
+
+</body>
+</html>
